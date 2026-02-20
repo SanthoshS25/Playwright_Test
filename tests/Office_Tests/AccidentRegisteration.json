@@ -1,0 +1,37 @@
+{
+    "Values":{
+        "Title" : "Test",
+        "CompanyName" : "Chengdu Nefab Packaging Engineering Co., Ltd.",
+        "CompanyHSManager" : "",
+        "Initiator": "",
+        "PhysicalLocation":"CN - Nefab Chengdu - Chengdu Office",
+        "AccidentId":"",
+        "LocalHSMgr":"",
+        "EmployeeName" : "Ravitest",
+        "Companycode":"CHENG",
+        "EmployeeEMail":"test@gmail.com",
+        "Region":"APAC",
+        "Phonenumberofpersoncompletingtheform":"12345678",
+        "Status":"Open",
+        "Closuredays":"",
+        "Ackdays":"",
+        "Firstname":"Ravi",
+        "Lastname":"R",
+        "Employeephonenumber":"1234567890",
+        "EmployeeId":"test001",
+        "Datetimeofaccident":"",
+        "Whatwastheemployeedoing":"still simply",
+        "ObjectSubstance":"test htted",
+        "Wheredidtheincidenthappen":"Common Areas",
+        "Datewhenreported":"",
+        "Describeindetailwhathappened":"test",
+        "Kindofeventsufferedbytheemployee":"Injury",
+        "Possiblecause":"Slip, Trip no fall",
+        "Actionproposal":"actions",
+        "Injurytype":"Amputations",
+        "Illnesstype":"Cardiovascular Diseases",
+        "Partofbodyaffected":"Ankle",
+        "Attachments":"EntityData/Files/File2.docx"
+
+    }
+}
